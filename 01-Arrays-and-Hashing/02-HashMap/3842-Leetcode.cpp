@@ -20,12 +20,12 @@ Time Complexity: O(n + nlogn) -> O(nlogn)
 Space Complexity: O(n) -> for answer array
 */
 
+
 #include <iostream>
 #include <vector>
 #include <algorithm>
 #include <cstring>
 using namespace std;
-
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
